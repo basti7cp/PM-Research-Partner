@@ -411,3 +411,7 @@
 - Status: gültig
 - Evidenzstatus: direkt belegt
 - Erkenntnis: Recherchekadenz, Stunden je Lauf, Stunden je Monat und Stunden je Jahr müssen auf einer gemeinsamen Formel beruhen; erst danach dürfen Ersparnis und Break-even berechnet werden.
+
+## ERR-020 · OpenSSH verwirft den temporären Testschlüssel
+
+03.12.2026 · Behoben. Im Codespace hatte der private Schlüssel des Signaturtests die Rechte `0644`. OpenSSH brach beim Signieren ab. Der Test setzt jetzt nach dem Erzeugen des Schlüssels explizit `0600` (nur der Besitzer darf lesen und schreiben). Der vollständige Retest auf `9f997be` bestand. [Abschlussprotokoll DEV-03](ARCHIV/TESTDURCHLAEUFE/TEST-015_DEV-03_RESTRIKTIONEN.md)

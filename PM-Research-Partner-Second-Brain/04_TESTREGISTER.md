@@ -209,6 +209,10 @@
 - Fehler/Lessons: ERR-019; LESSON-044.
 - Archiv: `ARCHIV/TESTDURCHLAEUFE/TEST-014_FACHAUFGABE_BUSINESS_CASE.md`
 
+## TEST-015 · DEV-03 im GitHub Codespace
+
+03.12.2026 · Technische Abnahme bestanden. Der Offline-Preflight bestand 193 Prüfungen. Nach Behebung von ERR-020 bestanden alle 418 Unit-Tests. [Abschlussprotokoll DEV-03](ARCHIV/TESTDURCHLAEUFE/TEST-015_DEV-03_RESTRIKTIONEN.md)
+
 ## Offene Pflicht-Tests
 
 - vollständiger Regressionstest FILE-005 gegen FILE-004,
