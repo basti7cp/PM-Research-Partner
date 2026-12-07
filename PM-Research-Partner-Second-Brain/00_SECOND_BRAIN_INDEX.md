@@ -7,7 +7,7 @@
 
 ## 1. Aktueller Stand in 60 Sekunden
 
-- **GitHub-Copilot-Entwicklung:** DEV-04 ist geprüft und in `main` integriert. [Abschlussprotokoll DEV-04](ARCHIV/TESTDURCHLAEUFE/TEST-016_DEV-04_COVERAGE.md) · [Abschlussprotokoll DEV-03](ARCHIV/TESTDURCHLAEUFE/TEST-015_DEV-03_RESTRIKTIONEN.md)
+- **GitHub-Copilot-Entwicklung:** DEV-05 ist geprüft und in `main` integriert. [Abschlussprotokoll DEV-05](ARCHIV/TESTDURCHLAEUFE/TEST-017_DEV-05_FEEDBACK.md) · [Abschlussprotokoll DEV-04](ARCHIV/TESTDURCHLAEUFE/TEST-016_DEV-04_COVERAGE.md) · [Abschlussprotokoll DEV-03](ARCHIV/TESTDURCHLAEUFE/TEST-015_DEV-03_RESTRIKTIONEN.md)
 - **PM Research Partner 2.0** ist die gültige Bezeichnung der Vollversion. Die Architektur ist funktionsfähig; mehrere Release- und Governance-Themen sind noch offen.
 - **PM Research Partner hybrid** ist die kompakte Arbeitsteilung: ChatGPT recherchiert und bewertet, Copilot v1.1 überträgt freigegebenes Evidence-Markdown technisch nach Excel. Die End-to-End-Abnahme fehlt.
 - **PM Research Partner 2.1 – DE/EN** ist in Arbeit. Ein gemeinsamer bilingualer GPT ist beschlossen; ein separater EN-GPT ist nicht vorgesehen.
@@ -184,7 +184,7 @@ Messmodell und KPIs: [08_BUSINESS_CASE_UND_VALUE.md](08_BUSINESS_CASE_UND_VALUE.
 | Register | vorhandener Bereich | nächste ID |
 |---|---|---|
 | Entscheidungen | DEC-001 bis DEC-023 | DEC-024 |
-| Tests | TEST-001 bis TEST-016 | TEST-017 |
+| Tests | TEST-001 bis TEST-017 | TEST-018 |
 | Fehler | ERR-001 bis ERR-020 | ERR-021 |
 | Lessons Learned | LESSON-001 bis LESSON-044 | LESSON-045 |
 | Rechercheläufe | RUN-001 bis RUN-009 | RUN-010 |

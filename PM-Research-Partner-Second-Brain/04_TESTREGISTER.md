@@ -23,6 +23,7 @@
 | TEST-014 | 31.08.2026 | Vollprüfung Fachaufgabe/Business Case | VER-002 | nicht bestanden; Zahlen inkonsistent |
 | TEST-015 | 03.12.2026 | DEV-03 · Restriktionen | Copilot | bestanden |
 | TEST-016 | 07.12.2026 | DEV-04 · Coverage-Steuerung | Copilot | bestanden |
+| TEST-017 | 07.12.2026 | DEV-05 · Rückkopplung Python/Copilot | Copilot | bestanden |
 
 ## Detailregister
 
@@ -228,3 +229,7 @@
 ## TEST-016 · DEV-04 im GitHub Codespace
 
 Die Abnahme umfasst 426 Unit-Tests einschließlich der acht DEV-04-Tests sowie 193 Offline-Preflight-Prüfungen. [Abschlussprotokoll DEV-04](ARCHIV/TESTDURCHLAEUFE/TEST-016_DEV-04_COVERAGE.md)
+
+## TEST-017 · DEV-05 im GitHub Codespace
+
+432 Unit-Tests einschließlich der sechs DEV-05-Tests und 193 Offline-Preflight-Prüfungen bestanden. [Abschlussprotokoll DEV-05](ARCHIV/TESTDURCHLAEUFE/TEST-017_DEV-05_FEEDBACK.md)
