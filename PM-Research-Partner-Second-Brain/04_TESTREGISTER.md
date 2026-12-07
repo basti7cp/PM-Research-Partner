@@ -1,6 +1,6 @@
 # Testregister
 
-**Stand:** 31.08.2026  
+**Stand:** 07.12.2026
 **Hinweis:** Das Register rekonstruiert dokumentierte Tests. Fehlende Originaleingaben oder Ergebnisdateien sind ausdrücklich gekennzeichnet.
 
 ## Übersicht
@@ -21,6 +21,8 @@
 | TEST-012 | 13.08.2026 | englische Anfrage | VER-002 | nicht bestanden |
 | TEST-013 | 10.–13.08.2026 | Update- und Quellenkritik | VER-002 | Quellenpräsentation nicht stabil |
 | TEST-014 | 31.08.2026 | Vollprüfung Fachaufgabe/Business Case | VER-002 | nicht bestanden; Zahlen inkonsistent |
+| TEST-015 | 03.12.2026 | DEV-03 · Restriktionen | Copilot | bestanden |
+| TEST-016 | 07.12.2026 | DEV-04 · Coverage-Steuerung | Copilot | bestanden |
 
 ## Detailregister
 
@@ -222,3 +224,7 @@
 - vollständiger DE/EN-Regressionssatz,
 - Gold-Standard-Vergleich der vorgesehenen Modelle.
 - korrigierter und mit aktuellen Annahmen freigegebener Business-Case-Rechentest.
+
+## TEST-016 · DEV-04 im GitHub Codespace
+
+Die Abnahme umfasst 426 Unit-Tests einschließlich der acht DEV-04-Tests sowie 193 Offline-Preflight-Prüfungen. [Abschlussprotokoll DEV-04](ARCHIV/TESTDURCHLAEUFE/TEST-016_DEV-04_COVERAGE.md)
