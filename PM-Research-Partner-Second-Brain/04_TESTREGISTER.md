@@ -1,6 +1,6 @@
 # Testregister
 
-**Stand:** 07.12.2026
+**Stand:** 08.12.2026
 **Hinweis:** Das Register rekonstruiert dokumentierte Tests. Fehlende Originaleingaben oder Ergebnisdateien sind ausdrücklich gekennzeichnet.
 
 ## Übersicht
@@ -24,6 +24,7 @@
 | TEST-015 | 03.12.2026 | DEV-03 · Restriktionen | Copilot | bestanden |
 | TEST-016 | 07.12.2026 | DEV-04 · Coverage-Steuerung | Copilot | bestanden |
 | TEST-017 | 07.12.2026 | DEV-05 · Rückkopplung Python/Copilot | Copilot | bestanden |
+| TEST-018 | 08.12.2026 | DEV-06 · Prompt-Konsolidierung | Copilot | bestanden |
 
 ## Detailregister
 
@@ -233,3 +234,7 @@ Die Abnahme umfasst 426 Unit-Tests einschließlich der acht DEV-04-Tests sowie 1
 ## TEST-017 · DEV-05 im GitHub Codespace
 
 432 Unit-Tests einschließlich der sechs DEV-05-Tests und 193 Offline-Preflight-Prüfungen bestanden. [Abschlussprotokoll DEV-05](ARCHIV/TESTDURCHLAEUFE/TEST-017_DEV-05_FEEDBACK.md)
+
+## TEST-018 · DEV-06 im GitHub Codespace
+
+432 Unit-Tests und 193 Offline-Preflight-Prüfungen bestanden. [Abschlussprotokoll DEV-06](ARCHIV/TESTDURCHLAEUFE/TEST-018_DEV-06_PROMPT_KONSOLIDIERUNG.md)
