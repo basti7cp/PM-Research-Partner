@@ -27,6 +27,7 @@
 | TEST-018 | 08.12.2026 | DEV-06 · Prompt-Konsolidierung | Copilot | bestanden |
 | TEST-019 | 08.12.2026 | DEV-07 · Quellenfilter | Copilot | bestanden, Merge offen |
 | TEST-020 | 08.12.2026 | DEV-08 · Portfolioabdeckung | Copilot | Regression bestanden |
+| TEST-021 | 08.12.2026 | DEV-10 · Quellenabgleich | Copilot | bestanden und integriert |
 
 ## Detailregister
 
@@ -249,3 +250,8 @@ Manuelle Regression bestätigt. 433 Unit-Tests und 193 Preflight-Prüfungen best
 ## TEST-020 · DEV-08 im GitHub Codespace
 
 435 Unit-Tests und 193 Preflight-Prüfungen im Codespace bestätigt. [Abnahmeprotokoll DEV-08](ARCHIV/TESTDURCHLAEUFE/TEST-020_DEV-08_PORTFOLIOABDECKUNG.md).
+
+
+## TEST-021 · DEV-10 im GitHub Codespace
+
+439 Unit-Tests und 193 Preflight-Prüfungen bestätigt. Manueller Merge auf main bestätigt. [Abnahmeprotokoll DEV-10](ARCHIV/TESTDURCHLAEUFE/TEST-021_DEV-10_QUELLENABGLEICH.md).
