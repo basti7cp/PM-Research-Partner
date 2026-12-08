@@ -26,6 +26,7 @@
 | TEST-017 | 07.12.2026 | DEV-05 · Rückkopplung Python/Copilot | Copilot | bestanden |
 | TEST-018 | 08.12.2026 | DEV-06 · Prompt-Konsolidierung | Copilot | bestanden |
 | TEST-019 | 08.12.2026 | DEV-07 · Quellenfilter | Copilot | bestanden, Merge offen |
+| TEST-020 | 08.12.2026 | DEV-08 · Portfolioabdeckung | Copilot | Regression bestanden |
 
 ## Detailregister
 
@@ -243,3 +244,8 @@ Die Abnahme umfasst 426 Unit-Tests einschließlich der acht DEV-04-Tests sowie 1
 ## TEST-019 · DEV-07 im GitHub Codespace
 
 Manuelle Regression bestätigt. 433 Unit-Tests und 193 Preflight-Prüfungen bestanden. [Abnahmeprotokoll DEV-07](ARCHIV/TESTDURCHLAEUFE/TEST-019_DEV-07_QUELLENFILTER.md)
+
+
+## TEST-020 · DEV-08 im GitHub Codespace
+
+435 Unit-Tests und 193 Preflight-Prüfungen im Codespace bestätigt. [Abnahmeprotokoll DEV-08](ARCHIV/TESTDURCHLAEUFE/TEST-020_DEV-08_PORTFOLIOABDECKUNG.md).
