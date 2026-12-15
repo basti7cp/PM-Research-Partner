@@ -1,6 +1,6 @@
 # Testregister
 
-**Stand:** 08.12.2026
+**Stand:** 15.12.2026
 **Hinweis:** Das Register rekonstruiert dokumentierte Tests. Fehlende Originaleingaben oder Ergebnisdateien sind ausdrücklich gekennzeichnet.
 
 ## Übersicht
@@ -27,6 +27,7 @@
 | TEST-018 | 08.12.2026 | DEV-06 · Prompt-Konsolidierung | Copilot | bestanden |
 | TEST-019 | 08.12.2026 | DEV-07 · Quellenfilter | Copilot | bestanden, Merge offen |
 | TEST-020 | 08.12.2026 | DEV-08 · Portfolioabdeckung | Copilot | Regression bestanden |
+| TEST-025 | 15.12.2026 | DEV-14 · APL-Verfügbarkeit bei offener Portfoliofrage | Copilot | Regression bestanden, Merge offen |
 
 ## Detailregister
 
@@ -249,3 +250,7 @@ Manuelle Regression bestätigt. 433 Unit-Tests und 193 Preflight-Prüfungen best
 ## TEST-020 · DEV-08 im GitHub Codespace
 
 435 Unit-Tests und 193 Preflight-Prüfungen im Codespace bestätigt. [Abnahmeprotokoll DEV-08](ARCHIV/TESTDURCHLAEUFE/TEST-020_DEV-08_PORTFOLIOABDECKUNG.md).
+
+## TEST-025 · DEV-14 im GitHub Codespace
+
+455 Unit-Tests und 193 Preflight-Prüfungen bestanden. Die archivierten MID-Daten bestätigten lokal die sichtbare APL-Verfügbarkeit bei offener Portfoliofrage. [Abnahmeprotokoll DEV-14](ARCHIV/TESTDURCHLAEUFE/TEST-025_DEV-14_PORTFOLIO_BLOCKER.md)
