@@ -29,6 +29,7 @@
 | TEST-020 | 08.12.2026 | DEV-08 · Portfolioabdeckung | Copilot | Regression bestanden |
 | TEST-025 | 15.12.2026 | DEV-14 · APL-Verfügbarkeit bei offener Portfoliofrage | Copilot | Regression bestanden, in Code-`main` gemergt |
 | TEST-026 | 16.12.2026 | DEV-15 · Excel vor und nach dem Chat-Review | Windows lokal und Entwicklungsumgebung | DEV-15-Tests und Preflight bestanden, Copilot-Praxistest offen |
+| TEST-027 | 16.12.2026 | DEV-16 · Rechercheurname in Excel | Copilot und Linux-Arbeitskopie | 462 Unit-Tests und 193 Preflight-Prüfungen bestanden. Ergebnis der Kontoerkennung im Praxistest offen. |
 
 ## Detailregister
 
@@ -259,3 +260,7 @@ Manuelle Regression bestätigt. 433 Unit-Tests und 193 Preflight-Prüfungen best
 ## TEST-026 · DEV-15 lokal unter Windows
 
 Auf Commit `e371d3e` liefen alle fünf DEV-15-Tests und 193 Preflight-Prüfungen erfolgreich. Im lokalen Gesamtlauf liefen 459 von 460 Tests ohne Fehler. Der bestehende DEV-03-Test brach beim Anlegen eines symbolischen Links mit `WinError 1314` ab. In der Entwicklungsumgebung bestand derselbe Commit alle 460 Tests. Copilot-Praxistest und Merge sind zum Dokumentationsstand offen. [Testprotokoll DEV-15](ARCHIV/TESTDURCHLAEUFE/TEST-026_DEV-15_CHAT_REVIEW.md).
+
+## TEST-027 · DEV-16 · Rechercheurname in Excel
+
+In der Linux-Arbeitskopie bestanden 462 Unit-Tests und 193 Offline-Preflight-Prüfungen. Der Anwender hat Schritt 5 durchgeführt. Das Ergebnis der Kontoerkennung in seiner Copilot-Sitzung ist noch nicht erfasst. [Testprotokoll DEV-16](ARCHIV/TESTDURCHLAEUFE/TEST-027_DEV-16_RECHERCHEURNAME.md)
