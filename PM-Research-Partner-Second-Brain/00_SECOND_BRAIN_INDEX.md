@@ -8,7 +8,8 @@
 ## 1. Aktueller Stand in 60 Sekunden
 
 - **GitHub-Copilot-Entwicklung:** DEV-06 ist in `main` integriert. Phase 2 ist abgeschlossen. Phase 3 ist für das Enterprise-Repo vorgesehen. In Phase 2.1 sind DEV-07 und DEV-08 getestet. [Abnahme DEV-08](ARCHIV/TESTDURCHLAEUFE/TEST-020_DEV-08_PORTFOLIOABDECKUNG.md). [Abnahme DEV-07](ARCHIV/TESTDURCHLAEUFE/TEST-019_DEV-07_QUELLENFILTER.md). [Abschlussprotokoll DEV-06](ARCHIV/TESTDURCHLAEUFE/TEST-018_DEV-06_PROMPT_KONSOLIDIERUNG.md) · [Abschlussprotokoll DEV-05](ARCHIV/TESTDURCHLAEUFE/TEST-017_DEV-05_FEEDBACK.md) · [Abschlussprotokoll DEV-04](ARCHIV/TESTDURCHLAEUFE/TEST-016_DEV-04_COVERAGE.md) · [Abschlussprotokoll DEV-03](ARCHIV/TESTDURCHLAEUFE/TEST-015_DEV-03_RESTRIKTIONEN.md)
-- **DEV-14** ist im Codespace getestet. Geprüfte APL-Verfügbarkeit bleibt bei offener Portfoliofrage sichtbar. Der Merge steht aus. [Abnahmeprotokoll DEV-14](ARCHIV/TESTDURCHLAEUFE/TEST-025_DEV-14_PORTFOLIO_BLOCKER.md)
+- **DEV-14** ist im Codespace getestet. Geprüfte APL-Verfügbarkeit bleibt bei offener Portfoliofrage sichtbar. Der Code ist seit PR #27 in `main`. [Abnahmeprotokoll DEV-14](ARCHIV/TESTDURCHLAEUFE/TEST-025_DEV-14_PORTFOLIO_BLOCKER.md)
+- **DEV-15** erstellt Excel und Prüfbericht vor dem Chat-Review. Eine bestätigte Entscheidung führt zu einer neuen Excel-Runde. Fünf DEV-15-Tests und 193 Preflight-Prüfungen sind lokal bestanden. Copilot-Praxistest und Merge sind offen. [Testprotokoll DEV-15](ARCHIV/TESTDURCHLAEUFE/TEST-026_DEV-15_CHAT_REVIEW.md).
 - **PM Research Partner 2.0** ist die gültige Bezeichnung der Vollversion. Die Architektur ist funktionsfähig; mehrere Release- und Governance-Themen sind noch offen.
 - **PM Research Partner hybrid** ist die kompakte Arbeitsteilung: ChatGPT recherchiert und bewertet, Copilot v1.1 überträgt freigegebenes Evidence-Markdown technisch nach Excel. Die End-to-End-Abnahme fehlt.
 - **PM Research Partner 2.1 – DE/EN** ist in Arbeit. Ein gemeinsamer bilingualer GPT ist beschlossen; ein separater EN-GPT ist nicht vorgesehen.
@@ -185,7 +186,7 @@ Messmodell und KPIs: [08_BUSINESS_CASE_UND_VALUE.md](08_BUSINESS_CASE_UND_VALUE.
 | Register | vorhandener Bereich | nächste ID |
 |---|---|---|
 | Entscheidungen | DEC-001 bis DEC-023 | DEC-024 |
-| Tests | TEST-001 bis TEST-020, TEST-025 | TEST-026 |
+| Tests | TEST-001 bis TEST-020, TEST-025 bis TEST-026 | TEST-027 |
 | Fehler | ERR-001 bis ERR-020 | ERR-021 |
 | Lessons Learned | LESSON-001 bis LESSON-044 | LESSON-045 |
 | Rechercheläufe | RUN-001 bis RUN-009 | RUN-010 |

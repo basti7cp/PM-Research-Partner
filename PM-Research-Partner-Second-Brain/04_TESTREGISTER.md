@@ -1,6 +1,6 @@
 # Testregister
 
-**Stand:** 15.12.2026
+**Stand:** 16.12.2026
 **Hinweis:** Das Register rekonstruiert dokumentierte Tests. Fehlende Originaleingaben oder Ergebnisdateien sind ausdrücklich gekennzeichnet.
 
 ## Übersicht
@@ -27,7 +27,8 @@
 | TEST-018 | 08.12.2026 | DEV-06 · Prompt-Konsolidierung | Copilot | bestanden |
 | TEST-019 | 08.12.2026 | DEV-07 · Quellenfilter | Copilot | bestanden, Merge offen |
 | TEST-020 | 08.12.2026 | DEV-08 · Portfolioabdeckung | Copilot | Regression bestanden |
-| TEST-025 | 15.12.2026 | DEV-14 · APL-Verfügbarkeit bei offener Portfoliofrage | Copilot | Regression bestanden, Merge offen |
+| TEST-025 | 15.12.2026 | DEV-14 · APL-Verfügbarkeit bei offener Portfoliofrage | Copilot | Regression bestanden, in Code-`main` gemergt |
+| TEST-026 | 16.12.2026 | DEV-15 · Excel vor und nach dem Chat-Review | Windows lokal und Entwicklungsumgebung | DEV-15-Tests und Preflight bestanden, Copilot-Praxistest offen |
 
 ## Detailregister
 
@@ -254,3 +255,7 @@ Manuelle Regression bestätigt. 433 Unit-Tests und 193 Preflight-Prüfungen best
 ## TEST-025 · DEV-14 im GitHub Codespace
 
 455 Unit-Tests und 193 Preflight-Prüfungen bestanden. Die archivierten MID-Daten bestätigten lokal die sichtbare APL-Verfügbarkeit bei offener Portfoliofrage. [Abnahmeprotokoll DEV-14](ARCHIV/TESTDURCHLAEUFE/TEST-025_DEV-14_PORTFOLIO_BLOCKER.md)
+
+## TEST-026 · DEV-15 lokal unter Windows
+
+Auf Commit `e371d3e` liefen alle fünf DEV-15-Tests und 193 Preflight-Prüfungen erfolgreich. Im lokalen Gesamtlauf liefen 459 von 460 Tests ohne Fehler. Der bestehende DEV-03-Test brach beim Anlegen eines symbolischen Links mit `WinError 1314` ab. In der Entwicklungsumgebung bestand derselbe Commit alle 460 Tests. Copilot-Praxistest und Merge sind zum Dokumentationsstand offen. [Testprotokoll DEV-15](ARCHIV/TESTDURCHLAEUFE/TEST-026_DEV-15_CHAT_REVIEW.md).
