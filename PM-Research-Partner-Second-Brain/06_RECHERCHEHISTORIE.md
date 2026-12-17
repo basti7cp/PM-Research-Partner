@@ -1,6 +1,6 @@
 # Recherchehistorie
 
-**Stand:** 31.08.2026  
+**Stand:** 17.12.2026  
 **Grundsatz:** Nur dokumentierbare Durchläufe oder klar erkennbare Entwicklungsphasen werden aufgenommen. Fehlende Zeiträume und Ergebnisdateien werden nicht erfunden.
 
 ## Chronologische Übersicht
@@ -16,6 +16,9 @@
 | RUN-007 | 06.08.2026 | korrigierter Ethernet-APL-Update | Baseline 01 | freigegeben mit offenem Hinweis |
 | RUN-008 | 10.–13.08.2026 | Ethernet-APL Update-Testserie | verschiedene alte Abrufstände | Quellenkonsistenz nicht stabil |
 | RUN-009 | 27.08.2026 | Verifikationsmatrix-Update | letzter Abruf 06.07.2026 | Anfrage belegt; finale Ergebnisdatei nicht verfügbar |
+| RUN-010 | 29.06.–03.12.2026 | Copilot, Ethernet-APL nach FIXs | original-01 | 87 von 96 Positionen abgeschlossen, Teilstand |
+| RUN-011 | 07.12.2026 | persönliches Ethernet-Marktupdate | registrierte Baseline beauftragt, ID noch zu verifizieren | Lauf- und Excel-Artefakte dokumentiert |
+| RUN-012 | 29.06.–08.12.2026 | Copilot, Ethernet-APL nach Phase 2 | original-01 | 0 von 96 abgeschlossen, 11 positive Fachstände im Teilstand |
 
 ## Detailregister
 
@@ -157,6 +160,18 @@
 - Freigabestatus: zu verifizieren
 - Verknüpfungen: OPEN-009.
 - Archiv: `ARCHIV/RECHERCHE_DURCHLAEUFE/RUN-009_2026-08-27_VERIFIKATIONSUPDATE.md`
+
+### RUN-010 · Copilot-APL-Lauf nach den FIXs
+
+[Archivprotokoll](ARCHIV/RECHERCHE_DURCHLAEUFE/RUN-010_2026-12-03_ETHERNET_APL_FIX.md)
+
+### RUN-011 · Persönliches Ethernet-Marktupdate
+
+[Archivprotokoll](ARCHIV/RECHERCHE_DURCHLAEUFE/RUN-011_2026-12-07_ETHERNET_MARKTUPDATE.md)
+
+### RUN-012 · Copilot-APL-Lauf nach Phase 2
+
+[Archivprotokoll](ARCHIV/RECHERCHE_DURCHLAEUFE/RUN-012_2026-12-08_ETHERNET_APL_DEV.md)
 
 ## Fachliche Baseline-Anker
 
