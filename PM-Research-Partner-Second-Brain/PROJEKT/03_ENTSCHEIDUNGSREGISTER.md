@@ -250,15 +250,15 @@
 
 ### DEC-024 · Regression vor PR, Merge durch Nutzer
 
-Gültig für Entwicklungsänderungen am Copilot-Arbeitsrepo. Jede Änderung läuft auf ihrem DEV- oder FIX-Branch, erhält eine zum Ist-Stand dokumentierte Regression und geht danach in die Prüfung. Der Nutzer entscheidet über den Merge. Abnahme und Projektwissen werden im Second Brain nachgeführt. [Gesamtabnahme Phase 1](https://github.com/basti7cp/pm-research-partner-copilot/blob/5590aaaec2fef48411e951513944da6506cc0805/docs/qa/phase1-final-acceptance.md) · [Copilot-Entwicklung und Betrieb](11_COPILOT_ENTWICKLUNG_UND_BETRIEB.md)
+Gültig für Entwicklungsänderungen am Copilot-Arbeitsrepo. Jede Änderung läuft auf ihrem DEV- oder FIX-Branch, erhält eine zum Ist-Stand dokumentierte Regression und geht danach in die Prüfung. Der Nutzer entscheidet über den Merge. Abnahme und Projektwissen werden im Second Brain nachgeführt. [Gesamtabnahme Phase 1](https://github.com/basti7cp/pm-research-partner-copilot/blob/5590aaaec2fef48411e951513944da6506cc0805/docs/qa/phase1-final-acceptance.md) · [Copilot-Entwicklung und Betrieb](../ENTWICKLUNG/11_COPILOT_ENTWICKLUNG_UND_BETRIEB.md)
 
 ### DEC-025 · Fachstatus und menschliche Prüfanfrage getrennt führen
 
-Bei einer modellbezogenen oder portfolioweiten Prüffrage bleibt ein unabhängiger, gültiger APL-Nachweis für die Position sichtbar. Fehlt der tragende Beleg, bleibt die betroffene Bewertung offen. Die Detailfrage steht im Prüfstand und die übrige ausführbare Arbeit läuft weiter. [TEST-022](ARCHIV/TESTDURCHLAEUFE/TEST-022_DEV-11_MODELLBLOCKER.md) · [TEST-025](ARCHIV/TESTDURCHLAEUFE/TEST-025_DEV-14_PORTFOLIO_BLOCKER.md)
+Bei einer modellbezogenen oder portfolioweiten Prüffrage bleibt ein unabhängiger, gültiger APL-Nachweis für die Position sichtbar. Fehlt der tragende Beleg, bleibt die betroffene Bewertung offen. Die Detailfrage steht im Prüfstand und die übrige ausführbare Arbeit läuft weiter. [TEST-022](../ARCHIV/TESTDURCHLAEUFE/TEST-022_DEV-11_MODELLBLOCKER.md) · [TEST-025](../ARCHIV/TESTDURCHLAEUFE/TEST-025_DEV-14_PORTFOLIO_BLOCKER.md)
 
 ### DEC-026 · Baseline nur aus ausdrücklich bestätigtem Stand registrieren
 
-Archivieren hält Ergebnis und Nachweise pro Runde fest. Zur Baseline wird die konkrete fachlich vollständige Version nach ausdrücklicher menschlicher Bestätigung und technischer Prüfung. [TEST-023](ARCHIV/TESTDURCHLAEUFE/TEST-023_DEV-12_ERGEBNISARCHIV.md)
+Archivieren hält Ergebnis und Nachweise pro Runde fest. Zur Baseline wird die konkrete fachlich vollständige Version nach ausdrücklicher menschlicher Bestätigung und technischer Prüfung. [TEST-023](../ARCHIV/TESTDURCHLAEUFE/TEST-023_DEV-12_ERGEBNISARCHIV.md)
 
 ## Nicht als Entscheidung gewertete frühere Vorschläge
 

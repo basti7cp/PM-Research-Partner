@@ -414,27 +414,27 @@
 
 ## ERR-020 · OpenSSH verwirft den temporären Testschlüssel
 
-03.12.2026 · Behoben. Im Codespace hatte der private Schlüssel des Signaturtests die Rechte `0644`. OpenSSH brach beim Signieren ab. Der Test setzt jetzt nach dem Erzeugen des Schlüssels explizit `0600` (nur der Besitzer darf lesen und schreiben). Der vollständige Retest auf `9f997be` bestand. [Abschlussprotokoll DEV-03](ARCHIV/TESTDURCHLAEUFE/TEST-015_DEV-03_RESTRIKTIONEN.md)
+03.12.2026 · Behoben. Im Codespace hatte der private Schlüssel des Signaturtests die Rechte `0644`. OpenSSH brach beim Signieren ab. Der Test setzt jetzt nach dem Erzeugen des Schlüssels explizit `0600` (nur der Besitzer darf lesen und schreiben). Der vollständige Retest auf `9f997be` bestand. [Abschlussprotokoll DEV-03](../ARCHIV/TESTDURCHLAEUFE/TEST-015_DEV-03_RESTRIKTIONEN.md)
 
 ## Copilot und Python · Fehlerfälle Dezember 2026
 
 ### ERR-021 · 96 offene Positionen nach Phase 2
 
-Der FIX-Teilstand schloss 87 von 96 APL-Positionen ab. Der DEV-Export schloss keine Position ab, enthielt aber 16 freigegebene Produkt-/Variantenclaims in 11 Positionen. JSON, Prüfstand und Excel stimmten überein. Konkrete offene Abrufprobleme betrafen neun Coverage-IDs und erklären nur einen Teil des Arbeitszustands. Die fehlenden Lauf- und Sitzungsspuren verhindern eine belastbare Zuordnung des Laufendes zu einem bestimmten DEV. DEV-13 bis DEV-15 helfen, weiterzuarbeiten und offene Prüfungen sichtbar zu machen. Der kontrollierte Live-Retest ist unter OPEN-020 erfasst. [FIX-Lauf](ARCHIV/RECHERCHE_DURCHLAEUFE/RUN-010_2026-12-03_ETHERNET_APL_FIX.md) · [DEV-Lauf](ARCHIV/RECHERCHE_DURCHLAEUFE/RUN-012_2026-12-08_ETHERNET_APL_DEV.md)
+Der FIX-Teilstand schloss 87 von 96 APL-Positionen ab. Der DEV-Export schloss keine Position ab, enthielt aber 16 freigegebene Produkt-/Variantenclaims in 11 Positionen. JSON, Prüfstand und Excel stimmten überein. Konkrete offene Abrufprobleme betrafen neun Coverage-IDs und erklären nur einen Teil des Arbeitszustands. Die fehlenden Lauf- und Sitzungsspuren verhindern eine belastbare Zuordnung des Laufendes zu einem bestimmten DEV. DEV-13 bis DEV-15 helfen, weiterzuarbeiten und offene Prüfungen sichtbar zu machen. Der kontrollierte Live-Retest ist unter OPEN-020 erfasst. [FIX-Lauf](../ARCHIV/RECHERCHE_DURCHLAEUFE/RUN-010_2026-12-03_ETHERNET_APL_FIX.md) · [DEV-Lauf](../ARCHIV/RECHERCHE_DURCHLAEUFE/RUN-012_2026-12-08_ETHERNET_APL_DEV.md)
 
 ### ERR-022 · Windows verhindert das Anlegen des Test-Symlinks
 
-Im Git-Klon bestand DEV-15 unter Windows 459 von 460 Tests. `test_redirected_output_and_wrong_directory` scheiterte beim Anlegen des Test-Symlinks mit `WinError 1314`. Der bestehende DEV-03-Test erreichte dadurch seine eigentliche Prüfung nicht. In der Entwicklungsumgebung bestanden alle 460 Tests. [TEST-026](ARCHIV/TESTDURCHLAEUFE/TEST-026_DEV-15_CHAT_REVIEW.md)
+Im Git-Klon bestand DEV-15 unter Windows 459 von 460 Tests. `test_redirected_output_and_wrong_directory` scheiterte beim Anlegen des Test-Symlinks mit `WinError 1314`. Der bestehende DEV-03-Test erreichte dadurch seine eigentliche Prüfung nicht. In der Entwicklungsumgebung bestanden alle 460 Tests. [TEST-026](../ARCHIV/TESTDURCHLAEUFE/TEST-026_DEV-15_CHAT_REVIEW.md)
 
 ### ERR-023 · DEV-12-Tests im ZIP ohne Git-Historie
 
-Drei Tests der Ergebnisablage scheiterten im ZIP-Test. Im Git-Klon traten sie nicht mehr auf. Diese Prüfungen benötigen die Git-Historie, um den Commit der Ausgabe zu protokollieren. [TEST-026](ARCHIV/TESTDURCHLAEUFE/TEST-026_DEV-15_CHAT_REVIEW.md)
+Drei Tests der Ergebnisablage scheiterten im ZIP-Test. Im Git-Klon traten sie nicht mehr auf. Diese Prüfungen benötigen die Git-Historie, um den Commit der Ausgabe zu protokollieren. [TEST-026](../ARCHIV/TESTDURCHLAEUFE/TEST-026_DEV-15_CHAT_REVIEW.md)
 
 ## Lessons Learned · Copilot und Python
 
 ### LESSON-045 · Fachstatus und Abdeckung separat prüfen
 
-Ein belegtes Modell kann die Existenz einer verfügbaren Technologievariante zeigen, während weitere Varianten oder die Portfolioliste offen bleiben. Für einen Negativstatus ist der Abschluss des betroffenen Umfangs entscheidend. [TEST-022](ARCHIV/TESTDURCHLAEUFE/TEST-022_DEV-11_MODELLBLOCKER.md) · [TEST-025](ARCHIV/TESTDURCHLAEUFE/TEST-025_DEV-14_PORTFOLIO_BLOCKER.md)
+Ein belegtes Modell kann die Existenz einer verfügbaren Technologievariante zeigen, während weitere Varianten oder die Portfolioliste offen bleiben. Für einen Negativstatus ist der Abschluss des betroffenen Umfangs entscheidend. [TEST-022](../ARCHIV/TESTDURCHLAEUFE/TEST-022_DEV-11_MODELLBLOCKER.md) · [TEST-025](../ARCHIV/TESTDURCHLAEUFE/TEST-025_DEV-14_PORTFOLIO_BLOCKER.md)
 
 ### LESSON-046 · Einen frühen Teilstand an seiner Laufspur prüfen
 
@@ -446,12 +446,12 @@ Unit-Tests und Offline-Preflight decken definierte Software-Szenarien ab. Quelle
 
 ### LESSON-048 · Plattformbedingungen sichtbar im Testbericht halten
 
-Einen Git-Klon einsetzen, wenn ein Test die Commit-Historie braucht. Die Python-Umgebung, fehlende Symlink-Berechtigung und andere Testvoraussetzungen explizit dokumentieren. Für Dateitests die erwartete UTF‑8-Kodierung festlegen. [TEST-026](ARCHIV/TESTDURCHLAEUFE/TEST-026_DEV-15_CHAT_REVIEW.md) · [DEV-13.1](https://github.com/basti7cp/pm-research-partner-copilot/pull/24)
+Einen Git-Klon einsetzen, wenn ein Test die Commit-Historie braucht. Die Python-Umgebung, fehlende Symlink-Berechtigung und andere Testvoraussetzungen explizit dokumentieren. Für Dateitests die erwartete UTF‑8-Kodierung festlegen. [TEST-026](../ARCHIV/TESTDURCHLAEUFE/TEST-026_DEV-15_CHAT_REVIEW.md) · [DEV-13.1](https://github.com/basti7cp/pm-research-partner-copilot/pull/24)
 
 ### LESSON-049 · Veröffentlichung und Baseline-Freigabe einzeln nachweisen
 
-Ein Teilstand ist archivierungsfähig. Für eine neue Referenzbaseline müssen die ausgewählte Version, die fachliche Freigabe und der vollständige Scope nachgewiesen sein. [TEST-023](ARCHIV/TESTDURCHLAEUFE/TEST-023_DEV-12_ERGEBNISARCHIV.md)
+Ein Teilstand ist archivierungsfähig. Für eine neue Referenzbaseline müssen die ausgewählte Version, die fachliche Freigabe und der vollständige Scope nachgewiesen sein. [TEST-023](../ARCHIV/TESTDURCHLAEUFE/TEST-023_DEV-12_ERGEBNISARCHIV.md)
 
 ### LESSON-050 · Fehlenden Zugriff positionsbezogen behandeln
 
-Fehlversuche auf Quell- und Coverage-Ebene protokollieren. Prüfen, ob ein zulässiger Alternativbeleg dieselbe Aussage tragen kann. Die konkrete Restfrage für Menschen formulieren, sobald eine menschliche Prüfung erforderlich ist. Weiterführbare Arbeit bleibt in der Arbeitsliste. [TEST-024](ARCHIV/TESTDURCHLAEUFE/TEST-024_DEV-13_REVIEWUEBERGABE.md)
+Fehlversuche auf Quell- und Coverage-Ebene protokollieren. Prüfen, ob ein zulässiger Alternativbeleg dieselbe Aussage tragen kann. Die konkrete Restfrage für Menschen formulieren, sobald eine menschliche Prüfung erforderlich ist. Weiterführbare Arbeit bleibt in der Arbeitsliste. [TEST-024](../ARCHIV/TESTDURCHLAEUFE/TEST-024_DEV-13_REVIEWUEBERGABE.md)

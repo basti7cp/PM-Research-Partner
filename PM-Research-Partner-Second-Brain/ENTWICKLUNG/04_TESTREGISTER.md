@@ -224,7 +224,7 @@
 
 ## TEST-015 · DEV-03 im GitHub Codespace
 
-03.12.2026 · Technische Abnahme bestanden. Der Offline-Preflight bestand 193 Prüfungen. Nach Behebung von ERR-020 bestanden alle 418 Unit-Tests. [Abschlussprotokoll DEV-03](ARCHIV/TESTDURCHLAEUFE/TEST-015_DEV-03_RESTRIKTIONEN.md)
+03.12.2026 · Technische Abnahme bestanden. Der Offline-Preflight bestand 193 Prüfungen. Nach Behebung von ERR-020 bestanden alle 418 Unit-Tests. [Abschlussprotokoll DEV-03](../ARCHIV/TESTDURCHLAEUFE/TEST-015_DEV-03_RESTRIKTIONEN.md)
 
 ## Offene Pflicht-Tests
 
@@ -238,52 +238,52 @@
 
 ## TEST-016 · DEV-04 im GitHub Codespace
 
-Die Abnahme umfasst 426 Unit-Tests einschließlich der acht DEV-04-Tests sowie 193 Offline-Preflight-Prüfungen. [Abschlussprotokoll DEV-04](ARCHIV/TESTDURCHLAEUFE/TEST-016_DEV-04_COVERAGE.md)
+Die Abnahme umfasst 426 Unit-Tests einschließlich der acht DEV-04-Tests sowie 193 Offline-Preflight-Prüfungen. [Abschlussprotokoll DEV-04](../ARCHIV/TESTDURCHLAEUFE/TEST-016_DEV-04_COVERAGE.md)
 
 ## TEST-017 · DEV-05 im GitHub Codespace
 
-432 Unit-Tests einschließlich der sechs DEV-05-Tests und 193 Offline-Preflight-Prüfungen bestanden. [Abschlussprotokoll DEV-05](ARCHIV/TESTDURCHLAEUFE/TEST-017_DEV-05_FEEDBACK.md)
+432 Unit-Tests einschließlich der sechs DEV-05-Tests und 193 Offline-Preflight-Prüfungen bestanden. [Abschlussprotokoll DEV-05](../ARCHIV/TESTDURCHLAEUFE/TEST-017_DEV-05_FEEDBACK.md)
 
 ## TEST-018 · DEV-06 im GitHub Codespace
 
-432 Unit-Tests und 193 Offline-Preflight-Prüfungen bestanden. [Abschlussprotokoll DEV-06](ARCHIV/TESTDURCHLAEUFE/TEST-018_DEV-06_PROMPT_KONSOLIDIERUNG.md)
+432 Unit-Tests und 193 Offline-Preflight-Prüfungen bestanden. [Abschlussprotokoll DEV-06](../ARCHIV/TESTDURCHLAEUFE/TEST-018_DEV-06_PROMPT_KONSOLIDIERUNG.md)
 
 ## TEST-019 · DEV-07 im GitHub Codespace
 
-Manuelle Regression bestätigt. 433 Unit-Tests und 193 Preflight-Prüfungen bestanden. [Abnahmeprotokoll DEV-07](ARCHIV/TESTDURCHLAEUFE/TEST-019_DEV-07_QUELLENFILTER.md)
+Manuelle Regression bestätigt. 433 Unit-Tests und 193 Preflight-Prüfungen bestanden. [Abnahmeprotokoll DEV-07](../ARCHIV/TESTDURCHLAEUFE/TEST-019_DEV-07_QUELLENFILTER.md)
 
 
 ## TEST-020 · DEV-08 im GitHub Codespace
 
-435 Unit-Tests und 193 Preflight-Prüfungen im Codespace bestätigt. [Abnahmeprotokoll DEV-08](ARCHIV/TESTDURCHLAEUFE/TEST-020_DEV-08_PORTFOLIOABDECKUNG.md).
+435 Unit-Tests und 193 Preflight-Prüfungen im Codespace bestätigt. [Abnahmeprotokoll DEV-08](../ARCHIV/TESTDURCHLAEUFE/TEST-020_DEV-08_PORTFOLIOABDECKUNG.md).
 
 ## TEST-021 · DEV-10 · Quellenabgleich
 
-08.12.2026 · 439 Unit-Tests, 193 Preflight, gemergt. [Abnahmeprotokoll](ARCHIV/TESTDURCHLAEUFE/TEST-021_DEV-10_QUELLENABGLEICH.md)
+08.12.2026 · 439 Unit-Tests, 193 Preflight, gemergt. [Abnahmeprotokoll](../ARCHIV/TESTDURCHLAEUFE/TEST-021_DEV-10_QUELLENABGLEICH.md)
 
 ## TEST-022 · DEV-11 · Modellblocker
 
-09.12.2026 · 445 Unit-Tests, 193 Preflight lokal. Codespace bestätigt, gemergt. [Abnahmeprotokoll](ARCHIV/TESTDURCHLAEUFE/TEST-022_DEV-11_MODELLBLOCKER.md)
+09.12.2026 · 445 Unit-Tests, 193 Preflight lokal. Codespace bestätigt, gemergt. [Abnahmeprotokoll](../ARCHIV/TESTDURCHLAEUFE/TEST-022_DEV-11_MODELLBLOCKER.md)
 
 ## TEST-023 · DEV-12 · Ergebnisarchiv
 
-09.12.2026 · 449 Unit-Tests, 193 Preflight, gemergt. [Abnahmeprotokoll](ARCHIV/TESTDURCHLAEUFE/TEST-023_DEV-12_ERGEBNISARCHIV.md)
+09.12.2026 · 449 Unit-Tests, 193 Preflight, gemergt. [Abnahmeprotokoll](../ARCHIV/TESTDURCHLAEUFE/TEST-023_DEV-12_ERGEBNISARCHIV.md)
 
 ## TEST-024 · DEV-13 · Review-Übergabe
 
-10.12.2026 · 450 Unit-Tests, 193 Preflight, gemergt. [Abnahmeprotokoll](ARCHIV/TESTDURCHLAEUFE/TEST-024_DEV-13_REVIEWUEBERGABE.md)
+10.12.2026 · 450 Unit-Tests, 193 Preflight, gemergt. [Abnahmeprotokoll](../ARCHIV/TESTDURCHLAEUFE/TEST-024_DEV-13_REVIEWUEBERGABE.md)
 
 ## TEST-025 · DEV-14 im GitHub Codespace
 
-455 Unit-Tests und 193 Preflight-Prüfungen bestanden. Die archivierten MID-Daten bestätigten lokal die sichtbare APL-Verfügbarkeit bei offener Portfoliofrage. [Abnahmeprotokoll DEV-14](ARCHIV/TESTDURCHLAEUFE/TEST-025_DEV-14_PORTFOLIO_BLOCKER.md)
+455 Unit-Tests und 193 Preflight-Prüfungen bestanden. Die archivierten MID-Daten bestätigten lokal die sichtbare APL-Verfügbarkeit bei offener Portfoliofrage. [Abnahmeprotokoll DEV-14](../ARCHIV/TESTDURCHLAEUFE/TEST-025_DEV-14_PORTFOLIO_BLOCKER.md)
 
 ## TEST-026 · DEV-15 lokal unter Windows
 
-Auf Commit `e371d3e` liefen alle fünf DEV-15-Tests und 193 Preflight-Prüfungen erfolgreich. Im lokalen Gesamtlauf liefen 459 von 460 Tests ohne Fehler. Der bestehende DEV-03-Test brach beim Anlegen eines symbolischen Links mit `WinError 1314` ab. In der Entwicklungsumgebung bestand derselbe Commit alle 460 Tests. Der Code wurde am 16.12. gemergt. Der Copilot-Praxistest ist offen. [Testprotokoll DEV-15](ARCHIV/TESTDURCHLAEUFE/TEST-026_DEV-15_CHAT_REVIEW.md).
+Auf Commit `e371d3e` liefen alle fünf DEV-15-Tests und 193 Preflight-Prüfungen erfolgreich. Im lokalen Gesamtlauf liefen 459 von 460 Tests ohne Fehler. Der bestehende DEV-03-Test brach beim Anlegen eines symbolischen Links mit `WinError 1314` ab. In der Entwicklungsumgebung bestand derselbe Commit alle 460 Tests. Der Code wurde am 16.12. gemergt. Der Copilot-Praxistest ist offen. [Testprotokoll DEV-15](../ARCHIV/TESTDURCHLAEUFE/TEST-026_DEV-15_CHAT_REVIEW.md).
 
 ## TEST-027 · DEV-16 · Rechercheurname in Excel
 
-In der Linux-Arbeitskopie bestanden 462 Unit-Tests und 193 Offline-Preflight-Prüfungen. Der Anwender hat Schritt 5 durchgeführt. Das Ergebnis der Kontoerkennung in seiner Copilot-Sitzung ist noch nicht erfasst. [Testprotokoll DEV-16](ARCHIV/TESTDURCHLAEUFE/TEST-027_DEV-16_RECHERCHEURNAME.md)
+In der Linux-Arbeitskopie bestanden 462 Unit-Tests und 193 Offline-Preflight-Prüfungen. Der Anwender hat Schritt 5 durchgeführt. Das Ergebnis der Kontoerkennung in seiner Copilot-Sitzung ist noch nicht erfasst. [Testprotokoll DEV-16](../ARCHIV/TESTDURCHLAEUFE/TEST-027_DEV-16_RECHERCHEURNAME.md)
 
 ## Historischer Nachweis · Phase 1
 
