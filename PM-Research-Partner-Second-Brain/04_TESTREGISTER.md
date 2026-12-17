@@ -1,6 +1,6 @@
 # Testregister
 
-**Stand:** 08.12.2026
+**Stand:** 17.12.2026
 **Hinweis:** Das Register rekonstruiert dokumentierte Tests. Fehlende Originaleingaben oder Ergebnisdateien sind ausdrücklich gekennzeichnet.
 
 ## Übersicht
@@ -25,8 +25,15 @@
 | TEST-016 | 07.12.2026 | DEV-04 · Coverage-Steuerung | Copilot | bestanden |
 | TEST-017 | 07.12.2026 | DEV-05 · Rückkopplung Python/Copilot | Copilot | bestanden |
 | TEST-018 | 08.12.2026 | DEV-06 · Prompt-Konsolidierung | Copilot | bestanden |
-| TEST-019 | 08.12.2026 | DEV-07 · Quellenfilter | Copilot | bestanden, Merge offen |
+| TEST-019 | 08.12.2026 | DEV-07 · Quellenfilter | Copilot | bestanden, später gemergt |
 | TEST-020 | 08.12.2026 | DEV-08 · Portfolioabdeckung | Copilot | Regression bestanden |
+| TEST-021 | 08.12.2026 | DEV-10 · Quellenabgleich | Codespace | 439 Unit-Tests, 193 Preflight, gemergt |
+| TEST-022 | 09.12.2026 | DEV-11 · Modellblocker | Entwicklungsumgebung und Codespace | 445 Unit-Tests, 193 Preflight lokal. Codespace bestätigt, gemergt |
+| TEST-023 | 09.12.2026 | DEV-12 · Ergebnisarchiv | Codespace | 449 Unit-Tests, 193 Preflight, gemergt |
+| TEST-024 | 10.12.2026 | DEV-13 · Review-Übergabe | Entwicklungsumgebung und Codespace | 450 Unit-Tests, 193 Preflight, gemergt |
+| TEST-025 | 15.12.2026 | DEV-14 · APL-Verfügbarkeit bei offener Portfoliofrage | Copilot | Regression bestanden, in Code-`main` gemergt |
+| TEST-026 | 16.12.2026 | DEV-15 · Excel vor und nach dem Chat-Review | Windows lokal und Entwicklungsumgebung | DEV-15-Tests und Preflight bestanden. Gemergt, Copilot-Praxistest offen |
+| TEST-027 | 16.12.2026 | DEV-16 · Rechercheurname in Excel | Copilot und Linux-Arbeitskopie | 462 Unit-Tests und 193 Preflight-Prüfungen bestanden. Ergebnis der Kontoerkennung im Praxistest offen. |
 
 ## Detailregister
 
@@ -249,3 +256,35 @@ Manuelle Regression bestätigt. 433 Unit-Tests und 193 Preflight-Prüfungen best
 ## TEST-020 · DEV-08 im GitHub Codespace
 
 435 Unit-Tests und 193 Preflight-Prüfungen im Codespace bestätigt. [Abnahmeprotokoll DEV-08](ARCHIV/TESTDURCHLAEUFE/TEST-020_DEV-08_PORTFOLIOABDECKUNG.md).
+
+## TEST-021 · DEV-10 · Quellenabgleich
+
+08.12.2026 · 439 Unit-Tests, 193 Preflight, gemergt. [Abnahmeprotokoll](ARCHIV/TESTDURCHLAEUFE/TEST-021_DEV-10_QUELLENABGLEICH.md)
+
+## TEST-022 · DEV-11 · Modellblocker
+
+09.12.2026 · 445 Unit-Tests, 193 Preflight lokal. Codespace bestätigt, gemergt. [Abnahmeprotokoll](ARCHIV/TESTDURCHLAEUFE/TEST-022_DEV-11_MODELLBLOCKER.md)
+
+## TEST-023 · DEV-12 · Ergebnisarchiv
+
+09.12.2026 · 449 Unit-Tests, 193 Preflight, gemergt. [Abnahmeprotokoll](ARCHIV/TESTDURCHLAEUFE/TEST-023_DEV-12_ERGEBNISARCHIV.md)
+
+## TEST-024 · DEV-13 · Review-Übergabe
+
+10.12.2026 · 450 Unit-Tests, 193 Preflight, gemergt. [Abnahmeprotokoll](ARCHIV/TESTDURCHLAEUFE/TEST-024_DEV-13_REVIEWUEBERGABE.md)
+
+## TEST-025 · DEV-14 im GitHub Codespace
+
+455 Unit-Tests und 193 Preflight-Prüfungen bestanden. Die archivierten MID-Daten bestätigten lokal die sichtbare APL-Verfügbarkeit bei offener Portfoliofrage. [Abnahmeprotokoll DEV-14](ARCHIV/TESTDURCHLAEUFE/TEST-025_DEV-14_PORTFOLIO_BLOCKER.md)
+
+## TEST-026 · DEV-15 lokal unter Windows
+
+Auf Commit `e371d3e` liefen alle fünf DEV-15-Tests und 193 Preflight-Prüfungen erfolgreich. Im lokalen Gesamtlauf liefen 459 von 460 Tests ohne Fehler. Der bestehende DEV-03-Test brach beim Anlegen eines symbolischen Links mit `WinError 1314` ab. In der Entwicklungsumgebung bestand derselbe Commit alle 460 Tests. Der Code wurde am 16.12. gemergt. Der Copilot-Praxistest ist offen. [Testprotokoll DEV-15](ARCHIV/TESTDURCHLAEUFE/TEST-026_DEV-15_CHAT_REVIEW.md).
+
+## TEST-027 · DEV-16 · Rechercheurname in Excel
+
+In der Linux-Arbeitskopie bestanden 462 Unit-Tests und 193 Offline-Preflight-Prüfungen. Der Anwender hat Schritt 5 durchgeführt. Das Ergebnis der Kontoerkennung in seiner Copilot-Sitzung ist noch nicht erfasst. [Testprotokoll DEV-16](ARCHIV/TESTDURCHLAEUFE/TEST-027_DEV-16_RECHERCHEURNAME.md)
+
+## Historischer Nachweis · Phase 1
+
+Am 02.12. wurden die zwölf FIXs gemeinsam technisch abgenommen. Der Nutzer bestätigte 407 Unit-Tests und 193 Preflight-Prüfungen im Codespace. Der exakte lokale Commit ist im damaligen Nachweis offen. [Gesamtabnahme Phase 1](https://github.com/basti7cp/pm-research-partner-copilot/blob/5590aaaec2fef48411e951513944da6506cc0805/docs/qa/phase1-final-acceptance.md)

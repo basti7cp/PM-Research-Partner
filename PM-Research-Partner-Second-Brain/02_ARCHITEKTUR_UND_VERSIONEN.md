@@ -1,6 +1,6 @@
 # Architektur und Versionen
 
-**Stand:** 31.08.2026  
+**Stand:** 17.12.2026  
 **Status:** gültig  
 **Einordnung:** Architektur- und Versionsübersicht
 
@@ -53,6 +53,10 @@ Ist der dokumentierte alte Markt- und Bewertungsstand. Sie ist Vergleichsbasis, 
 ### Ergebnis und Quality Gate
 
 Recherche, Quellenprüfung, Advisor-Perspektive und Final Approval führen zu einer freizugebenden Datei. Bei der Hybridvariante ist ein freigegebenes Evidence-Markdown die Schnittstelle zur Excel-Erzeugung.
+
+### Copilot und Python im Arbeitsrepo
+
+Copilot führt die Recherche und dokumentiert Evidenz und Reviewentscheidungen. Der Python-Workflow bindet den Auftrag an Route, Scope und Baseline, validiert Runden und erzeugt Excel und Prüfbericht. Fachstatus, Abdeckung, Review und technische Dateiqualität sind getrennte Zustände. Für den verlinkten Arbeitsstand unterstützt `ethernet` den operativen Export. Die Verifikationsroute ist strukturell vorbereitet. Siehe [Copilot-Entwicklung und Betrieb](11_COPILOT_ENTWICKLUNG_UND_BETRIEB.md) und [Datenvertrag](https://github.com/basti7cp/pm-research-partner-copilot/blob/5590aaaec2fef48411e951513944da6506cc0805/docs/data-contract.md).
 
 ## 2. Aktive Routen
 

@@ -1,13 +1,14 @@
 # PM Research Partner – Second Brain
 
-**Grundstand:** 31.08.2026 · Copilot-Entwicklung ergänzt am 08.12.2026
+**Grundstand:** 31.08.2026 · Aktualisiert am 17.12.2026
 **Status:** gültig  
 **Evidenzstatus:** mehrfach bestätigt  
 **Zweck:** zentraler Einstiegspunkt und aktuelle Wahrheit für alle Durchläufe des PM Research Partners, PM Research Partners 2.0, der Hybridvariante und der entstehenden 2.1-DE/EN-Fassung
 
 ## 1. Aktueller Stand in 60 Sekunden
 
-- **GitHub-Copilot-Entwicklung:** DEV-06 ist in `main` integriert. Phase 2 ist abgeschlossen. Phase 3 ist für das Enterprise-Repo vorgesehen. In Phase 2.1 sind DEV-07 und DEV-08 getestet. [Abnahme DEV-08](ARCHIV/TESTDURCHLAEUFE/TEST-020_DEV-08_PORTFOLIOABDECKUNG.md). [Abnahme DEV-07](ARCHIV/TESTDURCHLAEUFE/TEST-019_DEV-07_QUELLENFILTER.md). [Abschlussprotokoll DEV-06](ARCHIV/TESTDURCHLAEUFE/TEST-018_DEV-06_PROMPT_KONSOLIDIERUNG.md) · [Abschlussprotokoll DEV-05](ARCHIV/TESTDURCHLAEUFE/TEST-017_DEV-05_FEEDBACK.md) · [Abschlussprotokoll DEV-04](ARCHIV/TESTDURCHLAEUFE/TEST-016_DEV-04_COVERAGE.md) · [Abschlussprotokoll DEV-03](ARCHIV/TESTDURCHLAEUFE/TEST-015_DEV-03_RESTRIKTIONEN.md)
+- **GitHub-Copilot-Entwicklung** · Phase 1 mit FIX-01 bis FIX-12 technisch abgenommen. `main` enthält DEV-16 bei [`5590aaa`](https://github.com/basti7cp/pm-research-partner-copilot/commit/5590aaaec2fef48411e951513944da6506cc0805). TEST-027 dokumentiert 462 Unit-Tests und 193 Offline-Preflight-Prüfungen in der Entwicklungsarbeitskopie. Der Praxistest der automatischen Kontoerkennung und die Ende-zu-Ende-Abnahme der Zielumgebung sind noch zu belegen. [Copilot-Entwicklung und Betrieb](11_COPILOT_ENTWICKLUNG_UND_BETRIEB.md)
+- **Operative Risiken** · Der FIX-/DEV-Vergleich dokumentiert einen durchgehend offenen DEV-Arbeitsstand. DEV-13 bis DEV-15 verbessern Übergabe und Sichtbarkeit. Die Ursache des damaligen Live-Laufendes bleibt offen. [ERR-021](05_FEHLER_UND_LESSONS_LEARNED.md#err-021--96-offene-positionen-nach-phase-2) · [Roadmap](09_OFFENE_PUNKTE_UND_ROADMAP.md)
 - **PM Research Partner 2.0** ist die gültige Bezeichnung der Vollversion. Die Architektur ist funktionsfähig; mehrere Release- und Governance-Themen sind noch offen.
 - **PM Research Partner hybrid** ist die kompakte Arbeitsteilung: ChatGPT recherchiert und bewertet, Copilot v1.1 überträgt freigegebenes Evidence-Markdown technisch nach Excel. Die End-to-End-Abnahme fehlt.
 - **PM Research Partner 2.1 – DE/EN** ist in Arbeit. Ein gemeinsamer bilingualer GPT ist beschlossen; ein separater EN-GPT ist nicht vorgesehen.
@@ -31,6 +32,7 @@
 | [08_BUSINESS_CASE_UND_VALUE.md](08_BUSINESS_CASE_UND_VALUE.md) | Nutzen, Messmodell, Kosten-/Lizenzlogik | für Stakeholder- und Investitionsfragen |
 | [09_OFFENE_PUNKTE_UND_ROADMAP.md](09_OFFENE_PUNKTE_UND_ROADMAP.md) | OPEN-Register, Prioritäten und Releasefolge | für nächste Arbeitsschritte |
 | [10_GLOSSAR_UND_REGELWERK.md](10_GLOSSAR_UND_REGELWERK.md) | verbindliche Fachbegriffe und Schutzregeln | bei Fach- und Statusfragen |
+| [11_COPILOT_ENTWICKLUNG_UND_BETRIEB.md](11_COPILOT_ENTWICKLUNG_UND_BETRIEB.md) | FIXs, DEVs, Betrieb und Regression | vor neuen Copilot-Läufen oder DEV-Abnahmen |
 | [ARCHIV](ARCHIV/) | einzelne Test-, Recherche- und Quellennachweise | für Detailprüfung |
 | [VORLAGEN](VORLAGEN/) | Vorlagen für RUN, TEST und DEC | bei neuen Einträgen |
 | [VALIDIERUNGSBERICHT_2026-08-31.md](VALIDIERUNGSBERICHT_2026-08-31.md) | Umfang und Ergebnis der Initialprüfung | für Abnahme und Übergabe |
@@ -121,7 +123,7 @@ Exakte Metadaten und historische Dateien: [07_PROMPT_UND_DATEIENREGISTER.md](07_
 | Verifikation | FILE-008, Stand 06.07.2026 | provisorische Baseline mit offiziellem Nachbelegungsbedarf |
 | Verifikationsupdate | RUN-009, Auftrag vom 27.08.2026 | Ergebnisdatei nicht im Korpus; Status zu prüfen |
 
-Die Research-Historie umfasst RUN-001 bis RUN-009. Neue Läufe beginnen mit RUN-010.
+Die [Recherchehistorie](06_RECHERCHEHISTORIE.md) umfasst RUN-001 bis RUN-012. RUN-010 und RUN-012 dokumentieren den Copilot-FIX-/DEV-Vergleich. RUN-011 verweist auf den persönlichen Ethernet-Lauf.
 
 ## 9. Wichtigste bestätigte Entscheidungen
 
@@ -183,12 +185,12 @@ Messmodell und KPIs: [08_BUSINESS_CASE_UND_VALUE.md](08_BUSINESS_CASE_UND_VALUE.
 
 | Register | vorhandener Bereich | nächste ID |
 |---|---|---|
-| Entscheidungen | DEC-001 bis DEC-023 | DEC-024 |
-| Tests | TEST-001 bis TEST-020 | TEST-021 |
-| Fehler | ERR-001 bis ERR-020 | ERR-021 |
-| Lessons Learned | LESSON-001 bis LESSON-044 | LESSON-045 |
-| Rechercheläufe | RUN-001 bis RUN-009 | RUN-010 |
-| Offene Punkte | OPEN-001 bis OPEN-018 | OPEN-019 |
+| Entscheidungen | DEC-001 bis DEC-026 | DEC-027 |
+| Tests | TEST-001 bis TEST-027 | TEST-028 |
+| Fehler | ERR-001 bis ERR-023 | ERR-024 |
+| Lessons Learned | LESSON-001 bis LESSON-050 | LESSON-051 |
+| Rechercheläufe | RUN-001 bis RUN-012 | RUN-013 |
+| Offene Punkte | OPEN-001 bis OPEN-023 | OPEN-024 |
 | operative Dateien | FILE-001 bis FILE-023 | FILE-024 |
 | Produkt-/Architekturversionen | VER-001 bis VER-005 | VER-006 |
 

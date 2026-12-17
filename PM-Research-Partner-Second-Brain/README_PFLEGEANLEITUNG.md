@@ -104,3 +104,10 @@ Eine einmal verwendete ID wird niemals neu vergeben.
 7. letztes Test- und Rechercheprotokoll
 8. `09_OFFENE_PUNKTE_UND_ROADMAP.md`
 
+
+## 11. Copilot-Abnahmen und Chatwissen übernehmen
+
+1. Im Code-Repo Pull Request, Zielbranch und Merge-Commit abgleichen. Arbeitscommit und getestete Umgebung getrennt festhalten.
+2. Chatbeobachtungen anhand von Laufartefakten, Abnahmeprotokollen und Releases prüfen. Fehlende End-to-End-Nachweise mit konkreter Restfrage in die Roadmap aufnehmen.
+3. Neue Detailnachweise mit stabilen IDs verlinken. Bei parallelen Dokumentationsbranches die vorhandenen IDs und Originalprotokolle zuerst zusammenführen.
+4. Eine neue Erkenntnis an der zuständigen Stelle eintragen und vom Index verlinken. Operative Regeln und Daten bleiben über gepinnte Quellen aus dem Arbeitsrepo prüfbar. [Copilot-Entwicklung und Betrieb](11_COPILOT_ENTWICKLUNG_UND_BETRIEB.md)
