@@ -5,10 +5,12 @@
 **Evidenzstatus:** mehrfach bestätigt  
 **Zweck:** zentraler Einstiegspunkt und aktuelle Wahrheit für alle Durchläufe des PM Research Partners, PM Research Partners 2.0, der Hybridvariante und der entstehenden 2.1-DE/EN-Fassung
 
+Neue Agentensitzungen öffnen diese Datei zuerst. Die [Agentenregeln](../AGENTS.md) legen fest, wie Inhalte gelesen, geprüft und ergänzt werden.
+
 ## 1. Aktueller Stand in 60 Sekunden
 
-- **GitHub-Copilot-Entwicklung** · Phase 1 mit FIX-01 bis FIX-12 technisch abgenommen. `main` enthält DEV-16 bei [`5590aaa`](https://github.com/basti7cp/pm-research-partner-copilot/commit/5590aaaec2fef48411e951513944da6506cc0805). TEST-027 dokumentiert 462 Unit-Tests und 193 Offline-Preflight-Prüfungen in der Entwicklungsarbeitskopie. Der Praxistest der automatischen Kontoerkennung und die Ende-zu-Ende-Abnahme der Zielumgebung sind noch zu belegen. [Copilot-Entwicklung und Betrieb](11_COPILOT_ENTWICKLUNG_UND_BETRIEB.md)
-- **Operative Risiken** · Der FIX-/DEV-Vergleich dokumentiert einen durchgehend offenen DEV-Arbeitsstand. DEV-13 bis DEV-15 verbessern Übergabe und Sichtbarkeit. Die Ursache des damaligen Live-Laufendes bleibt offen. [ERR-021](05_FEHLER_UND_LESSONS_LEARNED.md#err-021--96-offene-positionen-nach-phase-2) · [Roadmap](09_OFFENE_PUNKTE_UND_ROADMAP.md)
+- **GitHub-Copilot-Entwicklung** · Phase 1 mit FIX-01 bis FIX-12 technisch abgenommen. `main` enthält DEV-16 bei [`5590aaa`](https://github.com/basti7cp/pm-research-partner-copilot/commit/5590aaaec2fef48411e951513944da6506cc0805). TEST-027 dokumentiert 462 Unit-Tests und 193 Offline-Preflight-Prüfungen in der Entwicklungsarbeitskopie. Der Praxistest der automatischen Kontoerkennung und die Ende-zu-Ende-Abnahme der Zielumgebung sind noch zu belegen. [Copilot-Entwicklung und Betrieb](ENTWICKLUNG/11_COPILOT_ENTWICKLUNG_UND_BETRIEB.md)
+- **Operative Risiken** · Der FIX-/DEV-Vergleich dokumentiert einen durchgehend offenen DEV-Arbeitsstand. DEV-13 bis DEV-15 verbessern Übergabe und Sichtbarkeit. Die Ursache des damaligen Live-Laufendes bleibt offen. [ERR-021](ENTWICKLUNG/05_FEHLER_UND_LESSONS_LEARNED.md#err-021--96-offene-positionen-nach-phase-2) · [Roadmap](PROJEKT/09_OFFENE_PUNKTE_UND_ROADMAP.md)
 - **PM Research Partner 2.0** ist die gültige Bezeichnung der Vollversion. Die Architektur ist funktionsfähig; mehrere Release- und Governance-Themen sind noch offen.
 - **PM Research Partner hybrid** ist die kompakte Arbeitsteilung: ChatGPT recherchiert und bewertet, Copilot v1.1 überträgt freigegebenes Evidence-Markdown technisch nach Excel. Die End-to-End-Abnahme fehlt.
 - **PM Research Partner 2.1 – DE/EN** ist in Arbeit. Ein gemeinsamer bilingualer GPT ist beschlossen; ein separater EN-GPT ist nicht vorgesehen.
@@ -17,25 +19,17 @@
 - **Quality Gate** ist vierstufig definiert, aber Rolleninhaber und verbindlicher Freigabenachweis sind noch festzulegen.
 - **Business Case:** Nutzen ist plausibel; 44 Stunden/Jahr sind eine historische Annahme, kein abgeschlossener Messwert. FILE-020 enthält zusätzlich einen frühen Kostenvergleich, dessen Zeitangaben widersprüchlich sind. Frühere Break-even-Zahlen sind nicht freigegeben.
 
-## 2. Navigation
+## 2. Einstieg nach Aufgabe
 
-| Dokument | Inhalt | Wann lesen? |
-|---|---|---|
-| [README_PFLEGEANLEITUNG.md](README_PFLEGEANLEITUNG.md) | Pflegeprozess, IDs, Abschlusscheck | vor jeder Ergänzung |
-| [01_PROJEKT_UND_ZIELBILD.md](01_PROJEKT_UND_ZIELBILD.md) | Zweck, Scope, Zielgruppen, Qualitätsversprechen | zum Einstieg |
-| [02_ARCHITEKTUR_UND_VERSIONEN.md](02_ARCHITEKTUR_UND_VERSIONEN.md) | Systemarchitektur, VER-Register, Konflikte | bei Release-/Architekturfragen |
-| [03_ENTSCHEIDUNGSREGISTER.md](03_ENTSCHEIDUNGSREGISTER.md) | alle beschlossenen und in Arbeit befindlichen Entscheidungen | vor Regeländerungen |
-| [04_TESTREGISTER.md](04_TESTREGISTER.md) | Testchronik und Ergebnisse | vor Regression und Freigabe |
-| [05_FEHLER_UND_LESSONS_LEARNED.md](05_FEHLER_UND_LESSONS_LEARNED.md) | Fehlerursachen, Korrekturen, generalisierte Regeln | vor Prompt-/Workflowänderungen |
-| [06_RECHERCHEHISTORIE.md](06_RECHERCHEHISTORIE.md) | dokumentierte Research-Durchläufe und Baselines | vor neuen Updates |
-| [07_PROMPT_UND_DATEIENREGISTER.md](07_PROMPT_UND_DATEIENREGISTER.md) | Rollen und Status operativer Dateien | vor Dateiauswahl |
-| [08_BUSINESS_CASE_UND_VALUE.md](08_BUSINESS_CASE_UND_VALUE.md) | Nutzen, Messmodell, Kosten-/Lizenzlogik | für Stakeholder- und Investitionsfragen |
-| [09_OFFENE_PUNKTE_UND_ROADMAP.md](09_OFFENE_PUNKTE_UND_ROADMAP.md) | OPEN-Register, Prioritäten und Releasefolge | für nächste Arbeitsschritte |
-| [10_GLOSSAR_UND_REGELWERK.md](10_GLOSSAR_UND_REGELWERK.md) | verbindliche Fachbegriffe und Schutzregeln | bei Fach- und Statusfragen |
-| [11_COPILOT_ENTWICKLUNG_UND_BETRIEB.md](11_COPILOT_ENTWICKLUNG_UND_BETRIEB.md) | FIXs, DEVs, Betrieb und Regression | vor neuen Copilot-Läufen oder DEV-Abnahmen |
-| [ARCHIV](ARCHIV/) | einzelne Test-, Recherche- und Quellennachweise | für Detailprüfung |
-| [VORLAGEN](VORLAGEN/) | Vorlagen für RUN, TEST und DEC | bei neuen Einträgen |
-| [VALIDIERUNGSBERICHT_2026-08-31.md](VALIDIERUNGSBERICHT_2026-08-31.md) | Umfang und Ergebnis der Initialprüfung | für Abnahme und Übergabe |
+| Aufgabe | Zuerst lesen |
+|---|---|
+| Projekt übernehmen oder Arbeitsstand klären | [Zielbild](PROJEKT/01_PROJEKT_UND_ZIELBILD.md) · [Roadmap und offene Praxisnachweise](PROJEKT/09_OFFENE_PUNKTE_UND_ROADMAP.md) |
+| Entscheidung oder Business Case nachvollziehen | [Entscheidungsregister](PROJEKT/03_ENTSCHEIDUNGSREGISTER.md) · [Business Case](PROJEKT/08_BUSINESS_CASE_UND_VALUE.md) |
+| DEV oder FIX bearbeiten | [Copilot-Entwicklung und Betrieb](ENTWICKLUNG/11_COPILOT_ENTWICKLUNG_UND_BETRIEB.md) · [Architektur und Versionen](ENTWICKLUNG/02_ARCHITEKTUR_UND_VERSIONEN.md) |
+| Regression prüfen oder Fehler untersuchen | [Testregister](ENTWICKLUNG/04_TESTREGISTER.md) · [Fehler und Lessons Learned](ENTWICKLUNG/05_FEHLER_UND_LESSONS_LEARNED.md) |
+| Recherche starten, wiederaufnehmen oder prüfen | [Recherchehistorie](RECHERCHE/06_RECHERCHEHISTORIE.md) · [Prompt- und Dateienregister](RECHERCHE/07_PROMPT_UND_DATEIENREGISTER.md) · [Fachregeln](RECHERCHE/10_GLOSSAR_UND_REGELWERK.md) |
+| Projektwissen pflegen | [Agentenregeln](../AGENTS.md) · [Pflegeanleitung](ARBEITSWEISE/README_PFLEGEANLEITUNG.md) · [Vorlagen](VORLAGEN/) |
+| Primärbeleg oder ältere Abnahme nachschlagen | [Archiv](ARCHIV/) · [Validierung der Initialbefüllung](VALIDIERUNGSBERICHT_2026-08-31.md) |
 
 ## 3. Systembild
 
@@ -112,7 +106,7 @@ Vor jedem Lauf sind Route, Master Prompt, Baseline, letzter Abruf und aktueller 
 | FILE-009 | Sprachplan | in Arbeit | noch nicht vollständig umgesetzt |
 | FILE-015 | Copilot v1.1 | in Arbeit | E2E-Abnahme fehlt |
 
-Exakte Metadaten und historische Dateien: [07_PROMPT_UND_DATEIENREGISTER.md](07_PROMPT_UND_DATEIENREGISTER.md).
+Exakte Metadaten und historische Dateien: [07_PROMPT_UND_DATEIENREGISTER.md](RECHERCHE/07_PROMPT_UND_DATEIENREGISTER.md).
 
 ## 8. Dokumentierte Research-Baselines und letzter Laufstand
 
@@ -123,7 +117,7 @@ Exakte Metadaten und historische Dateien: [07_PROMPT_UND_DATEIENREGISTER.md](07_
 | Verifikation | FILE-008, Stand 06.07.2026 | provisorische Baseline mit offiziellem Nachbelegungsbedarf |
 | Verifikationsupdate | RUN-009, Auftrag vom 27.08.2026 | Ergebnisdatei nicht im Korpus; Status zu prüfen |
 
-Die [Recherchehistorie](06_RECHERCHEHISTORIE.md) umfasst RUN-001 bis RUN-012. RUN-010 und RUN-012 dokumentieren den Copilot-FIX-/DEV-Vergleich. RUN-011 verweist auf den persönlichen Ethernet-Lauf.
+Die [Recherchehistorie](RECHERCHE/06_RECHERCHEHISTORIE.md) umfasst RUN-001 bis RUN-012. RUN-010 und RUN-012 dokumentieren den Copilot-FIX-/DEV-Vergleich. RUN-011 verweist auf den persönlichen Ethernet-Lauf.
 
 ## 9. Wichtigste bestätigte Entscheidungen
 
@@ -138,7 +132,7 @@ Die [Recherchehistorie](06_RECHERCHEHISTORIE.md) umfasst RUN-001 bis RUN-012. RU
 - DEC-021: direkte Quellenoptimierung als eigener Entwicklungsstrang.
 - DEC-023: dieses modulare Second Brain ist die projektübergreifende Wissensbasis.
 
-Vollständige Begründungen: [03_ENTSCHEIDUNGSREGISTER.md](03_ENTSCHEIDUNGSREGISTER.md).
+Vollständige Begründungen: [03_ENTSCHEIDUNGSREGISTER.md](PROJEKT/03_ENTSCHEIDUNGSREGISTER.md).
 
 ## 10. Kritische bekannte Fehlerbilder
 
@@ -154,7 +148,7 @@ Vollständige Begründungen: [03_ENTSCHEIDUNGSREGISTER.md](03_ENTSCHEIDUNGSREGIS
 | gewünschte EN-Ausgabe bleibt deutsch | ERR-014 | zentrale Sprachsteuerung und Regression |
 | Quelle allgemein oder im falschen Produktkontext | ERR-016 bis ERR-018 | Atomisierung, Direktquelle, korrekte Sicherheitsbewertung |
 
-Alle Korrekturen und 43 generalisierten Lessons Learned: [05_FEHLER_UND_LESSONS_LEARNED.md](05_FEHLER_UND_LESSONS_LEARNED.md).
+Alle Korrekturen und 43 generalisierten Lessons Learned: [05_FEHLER_UND_LESSONS_LEARNED.md](ENTWICKLUNG/05_FEHLER_UND_LESSONS_LEARNED.md).
 
 ## 11. P0-Risiken und nächste Schritte
 
@@ -168,7 +162,7 @@ Alle Korrekturen und 43 generalisierten Lessons Learned: [05_FEHLER_UND_LESSONS_
 | OPEN-009 | Lauf 27.08. | Ergebnis beschaffen oder reproduzieren | Ergebnis/Freigabe eindeutig dokumentiert |
 | OPEN-005 | DE/EN 2.1 | Routing/Master/Mapping migrieren und testen | zweisprachige Regression bestanden |
 
-Vollständige 17-Punkte-Roadmap: [09_OFFENE_PUNKTE_UND_ROADMAP.md](09_OFFENE_PUNKTE_UND_ROADMAP.md).
+Vollständige 17-Punkte-Roadmap: [09_OFFENE_PUNKTE_UND_ROADMAP.md](PROJEKT/09_OFFENE_PUNKTE_UND_ROADMAP.md).
 
 ## 12. Business-Case-Status
 
@@ -179,7 +173,7 @@ Vollständige 17-Punkte-Roadmap: [09_OFFENE_PUNKTE_UND_ROADMAP.md](09_OFFENE_PUN
 - Aktueller Hybrid: ChatGPT für Recherche/Reasoning, Copilot Chat Basic für Excel-Übertragung.
 - Premium- oder finale Lizenzentscheidung: erst nach E2E- und Pilotmessung.
 
-Messmodell und KPIs: [08_BUSINESS_CASE_UND_VALUE.md](08_BUSINESS_CASE_UND_VALUE.md).
+Messmodell und KPIs: [08_BUSINESS_CASE_UND_VALUE.md](PROJEKT/08_BUSINESS_CASE_UND_VALUE.md).
 
 ## 13. Registerumfang und nächste IDs
 
